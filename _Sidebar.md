@@ -4,6 +4,6 @@
 
 :computer: [Metodología de trabajo]()
 
-:computer: [Tablero del proyecto]()
+:computer: [Tablero del proyecto](https://github.com/orgs/CodeSystem2022/projects/1272)
 
 :computer: [Stack]()
