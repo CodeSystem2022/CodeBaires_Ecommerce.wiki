@@ -5,7 +5,7 @@
 
 <h2>Proyecto Final de la Tecnicatura</h2>
 
-<h3>Tecnologías utilizadas:</h3>
+<h3>Stack utilizado:</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
