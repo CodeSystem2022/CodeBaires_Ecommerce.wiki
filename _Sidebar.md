@@ -1,6 +1,6 @@
 :computer: [Home](https://github.com/CodeSystem2022/CodeBaires_Ecommerce/wiki)
 
-:computer: [Brief]()
+:computer: [Brief](https://github.com/CodeSystem2022/CodeBaires_Ecommerce/wiki/Brief)
 
 :computer: [Metodología de trabajo]()
 
